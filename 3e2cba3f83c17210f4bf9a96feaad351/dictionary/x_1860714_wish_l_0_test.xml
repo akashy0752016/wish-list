@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="99dc72bf83c17210f4bf9a96feaad35c" label="test" max_length="40" name="x_1860714_wish_l_0_test" type="collection">
+        <element label="Item" mandatory="true" max_length="125" name="item" type="string"/>
+        <element label="Requester" mandatory="true" max_length="1024" name="requester" reference="sys_user" type="glide_list"/>
+    </element>
+</database>
